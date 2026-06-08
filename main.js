@@ -1,50 +1,49 @@
-let voto = prompt('Scrivi il tuo voto')
+let temp = prompt('Scrivi la temperatura')
 
 
-if (voto < 18) {
-    console.log('Insufficiente');
-} else if (voto >= 18 && voto < 21) {
-    console.log('Sufficiente')
-} else if (voto >= 21 && voto < 24) {
-    console.log('Buono')
-} else if (voto >= 24 && voto < 27) {
-    console.log('Distinto')
-} else if (voto >= 27 && voto <= 29) {
-    console.log('Ottimo')
-} else if (voto == 30) {
-    console.log('Eccellente')
+if (temp < -10) {
+    console.log('copriti…ancora ti raffreddi')
+} else if (temp >= -10 && temp < 0) {
+    console.log('non è tanto il freddo quanto l’umidità')
+} else if (temp >= 0 && temp < 20) {
+    console.log('non ci sono più le mezze stagioni');
+} else if (temp >= 20 && temp < 30) {
+    console.log('mi dia una peroni sudata')
+} else if (temp >= 30) {
+    console.log('lu mare, lu sole, lu ientu')
 } else {
-    console.log('Il voto non è valido');
+    console.log('La temperatura non è valida');
 }
 
 
 switch (true) {
-    case voto < 18:
-        console.log('Insufficiente');
+    case temp < -10:
+        console.log('copriti…ancora ti raffreddi');
 
         break;
 
-    case voto >= 18 && voto < 21:
-        console.log('Sufficiente');
+    case temp >= -10 && temp < 0:
+        console.log('non è tanto il freddo quanto l’umidità');
 
         break;
-    case voto >= 21 && voto < 24:
-        console.log('Buono');
+
+    case temp >= 0 && temp < 20:
+        console.log('non ci sono più le mezze stagioni');
 
         break;
-    case voto >= 24 && voto < 27:
-        console.log('Distinto');
+
+    case temp >= 20 && temp < 30:
+        console.log('mi dia una peroni sudata');
 
         break;
-    case voto >= 27 && voto <= 29:
-        console.log('Ottimo');
+
+    case temp >= 30:
+        console.log('lu mare, lu sole, lu ientu');
 
         break;
-    case voto == 30:
-        console.log('Eccellente');
 
-        break;
     default:
-        console.log('Il voto non è valido');
+        console.log('La temperatura non è valida');
+
         break;
 }
