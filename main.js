@@ -1,49 +1,9 @@
-let temp = prompt('Scrivi la temperatura')
+let num = 2;
 
+let tabellina = 0
 
-if (temp < -10) {
-    console.log('copriti…ancora ti raffreddi')
-} else if (temp >= -10 && temp < 0) {
-    console.log('non è tanto il freddo quanto l’umidità')
-} else if (temp >= 0 && temp < 20) {
-    console.log('non ci sono più le mezze stagioni');
-} else if (temp >= 20 && temp < 30) {
-    console.log('mi dia una peroni sudata')
-} else if (temp >= 30) {
-    console.log('lu mare, lu sole, lu ientu')
-} else {
-    console.log('La temperatura non è valida');
-}
+for (let i = 1; i <= 10; i++) {
+    tabellina += num
 
-
-switch (true) {
-    case temp < -10:
-        console.log('copriti…ancora ti raffreddi');
-
-        break;
-
-    case temp >= -10 && temp < 0:
-        console.log('non è tanto il freddo quanto l’umidità');
-
-        break;
-
-    case temp >= 0 && temp < 20:
-        console.log('non ci sono più le mezze stagioni');
-
-        break;
-
-    case temp >= 20 && temp < 30:
-        console.log('mi dia una peroni sudata');
-
-        break;
-
-    case temp >= 30:
-        console.log('lu mare, lu sole, lu ientu');
-
-        break;
-
-    default:
-        console.log('La temperatura non è valida');
-
-        break;
-}
+    console.log(`${num} x ${i} = ${tabellina}`);
+};
